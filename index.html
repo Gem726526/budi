@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Happy birthday Budi</title>
+<meta name="claude:search" content="A playful birthday website for Budi. Written in English and Nepali, with fireworks wherever she taps. She opens a wrapped gift, meets a cartoon couple who grow old together on a slider, and lights a cake candle, plays nine question levels that each unlock a surprise, collects photo awards, brushes marigolds off a hidden picture, claims love coupons, watches a video message and reads a letter. Crimson, marigold and green, like a festive greeting card.">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="A parcel for one Budi">
+<meta property="og:description" content="खोल न, के रहेछ! Tap to open it.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Kalam:wght@400;700&family=Mukta:wght@400;600&display=swap">
+<style>
+:root{--night:#35081c;--red:#b50f2e;--gold:#ffb01f;--green:#0c5637;--pink:#ffe3e4;--ink:#35081c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color-scheme:light;background:var(--night);color:var(--ink);font:17px/1.55 Mukta,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",Mukta,system-ui,sans-serif;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,6vw,52px)}h3{font-size:23px}p{margin:0;max-width:60ch}
+img{display:block;width:100%;object-fit:cover}
+.band{padding:clamp(48px,8vw,96px) max(5vw,18px)}.in{max-width:1120px;margin:auto}.lead{margin:12px 0 28px;font-size:18px}.band{position:relative}.toran{position:absolute;inset:-6px 0 auto;height:62px;background:var(--toran) 50% 0/150px 62px repeat-x;pointer-events:none;z-index:1}.toran+*{padding-top:22px}
+.eye{transform-box:fill-box;transform-origin:center;animation:bl 4.2s infinite}@keyframes bl{0%,94%,100%{transform:none}97%{transform:scaleY(.1)}}.old{opacity:var(--age,0)}
+button{font:600 17px/1.2 "Baloo 2",Mukta,sans-serif;min-height:48px;padding:10px 22px;border:0;border-radius:99px;background:var(--gold);color:var(--ink);cursor:pointer;touch-action:manipulation}
+button:active{transform:scale(.97)}:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 3px var(--ink)}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9}
+.np,figcaption p{font-family:Kalam,Mukta,"Noto Sans Devanagari",cursive;font-weight:700;line-height:1.5}figcaption p{font-weight:400}h2+.np{font-size:clamp(20px,3vw,26px);margin-top:10px}.np+.lead{margin-top:4px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<canvas id="fx" aria-hidden="true"></canvas>
+<style>
+#gift{position:fixed;inset:0;z-index:8;background:radial-gradient(circle at 50% 58%,#b50f2e,#35081c 72%);color:#fff;display:grid;place-content:center;justify-items:center;text-align:center;padding:20px;transition:opacity .7s .75s,visibility 0s 1.5s}
+#gift h2{font-size:clamp(32px,8vw,50px)}#gift button{all:unset;cursor:pointer;width:min(320px,76vw);margin:14px 0 6px;-webkit-tap-highlight-color:transparent}#gift button:focus-visible{outline:3px solid #fff;border-radius:20px}
+#gift svg{display:block;width:100%;overflow:visible;animation:wig 2.4s infinite}#gift .lid{transition:transform .8s cubic-bezier(.3,1.4,.5,1),opacity .5s .5s;transform-origin:250px 120px}
+#gift.open{opacity:0;visibility:hidden}#gift.open svg{animation:none}#gift.open .lid{transform:translate(40px,-190px) rotate(38deg);opacity:0}
+@keyframes wig{0%,70%,100%{transform:none}76%{transform:rotate(-3deg)}82%{transform:rotate(3deg)}88%{transform:rotate(-2deg)}94%{transform:rotate(2deg)}}
+.pt{position:fixed;top:-30px;width:16px;height:22px;border-radius:80% 10% 80% 30%;z-index:7;pointer-events:none;animation:fall var(--d) var(--w) linear both}@keyframes fall{to{transform:translate(var(--x),110vh) rotate(720deg)}}
+</style>
+<div id="gift"><h2>A parcel for one Budi</h2><button id="open" aria-label="Open the gift"><svg viewBox="0 0 320 300" aria-hidden="true">
+<ellipse cx="160" cy="284" rx="140" ry="14" fill="#1d0410"/><path d="M42 126h236v156H42Z" fill="#ff5a6e"/><path d="M214 126h64v156h-64Z" fill="#d93450"/><path d="M138 126h44v156h-44Z" fill="#ffb01f"/>
+<g fill="#ffe3e4"><circle cx="72" cy="168" r="6"/><circle cx="106" cy="214" r="6"/><circle cx="70" cy="252" r="6"/><circle cx="212" cy="164" r="6"/><circle cx="250" cy="210" r="6"/><circle cx="208" cy="250" r="6"/></g>
+<g class="lid"><path d="M28 88h264v44H28Z" fill="#ff7485"/><path d="M214 88h78v44h-78Z" fill="#e5445e"/><path d="M136 88h48v44h-48Z" fill="#ffc34f"/><path d="M160 86Q86 84 84 44 88 8 126 30 152 48 160 86Q168 48 194 30 232 8 236 44 234 84 160 86Z" fill="#ffb01f"/><path d="M156 80Q108 74 104 48 112 32 130 48 146 60 156 80ZM164 80Q212 74 216 48 208 32 190 48 174 60 164 80Z" fill="#c9760c"/><circle cx="160" cy="84" r="14" fill="#ffd66b"/></g>
+<g transform="rotate(-7 90 200)"><path d="M56 176h118l16 24-16 24H56Z" fill="#fff"/><circle cx="176" cy="200" r="4" fill="#b50f2e"/><text x="66" y="197" font-family="Kalam,sans-serif" font-weight="700" font-size="17" fill="#35081c">मेरी बुढीलाई</text><text x="66" y="216" font-family="Kalam,sans-serif" font-size="14" fill="#35081c">तिम्रो बुढोबाट</text></g></svg></button>
+<p class="np" lang="ne">खोल न, के रहेछ!</p><p>Tap the gift to open it</p></div>
+
+
+<style>
+#top{position:relative;height:100svh;min-height:600px;max-height:940px;overflow:hidden;color:#fff;text-align:center;background:linear-gradient(#35081c,#8d1231 48%,#ff8a3a 82%)}
+#top .scene{position:absolute;inset:0;width:100%;height:100%}
+#top .say{z-index:3;position:relative;padding:clamp(34px,7vh,74px) 18px 0}
+#top h1{font-size:clamp(42px,9vw,76px)}#top .say p{margin:10px auto 0;font-size:19px;max-width:32ch}
+#top .cake{position:absolute;left:50%;bottom:104px;width:min(210px,48vw,30vh);z-index:2;transform:translateX(-50%)}
+#top .duo{position:absolute;bottom:126px;left:50%;width:min(196px,45vw,29vh);transition:transform .4s}#top .duo.a{transform:translateX(-103%) rotate(-3deg)}#top .duo.b{transform:translateX(3%) rotate(3deg)}#top .lit~.duo svg,#top .party svg{animation:hop .6s 8 alternate ease-in-out}.duo.b svg{animation-delay:.2s!important}.duo svg{display:block;overflow:visible}@keyframes hop{to{transform:translateY(-16px)}}
+#top .act{z-index:3;position:absolute;bottom:30px;left:0;right:0;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+#snd{background:var(--night);color:#fff}
+.flame{opacity:0;transform-origin:120px 44px}.lit .flame{opacity:1;animation:f .5s infinite alternate ease-in-out}
+@keyframes f{from{transform:scale(.94,1) rotate(-3deg)}to{transform:scale(1.04,1.1) rotate(3deg)}}
+</style>
+<header id="top">
+<svg class="scene" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff0e4"/><stop offset="1" stop-color="#f39a86"/></linearGradient>
+<g id="m"><g fill="#f07c0c"><circle cy="-12" r="9"/><circle cx="10" cy="-6" r="9"/><circle cx="11" cy="6" r="9"/><circle cy="12" r="9"/><circle cx="-10" cy="7" r="9"/><circle cx="-11" cy="-5" r="9"/></g><g fill="#ffb01f"><circle cy="-6" r="7"/><circle cx="6" cy="3" r="7"/><circle cx="-6" cy="3" r="7"/></g><circle r="4" fill="#ffd66b"/></g></defs>
+<g fill="#ffe3c4"><circle cx="330" cy="90" r="2"/><circle cx="420" cy="210" r="2"/><circle cx="505" cy="60" r="3"/><circle cx="700" cy="50" r="2"/><circle cx="790" cy="170" r="3"/><circle cx="905" cy="80" r="2"/><circle cx="120" cy="140" r="3"/><circle cx="1080" cy="190" r="2"/></g>
+<path d="M0 560 130 500 230 470 330 480 440 372Q475 325 520 335Q570 330 600 372L690 440 740 482 850 470 925 392Q950 368 975 396L1060 470 1200 530V800H0Z" fill="url(#s)"/>
+<path d="M520 335 498 420 545 470 510 560H740L690 440 600 372Q570 330 520 335ZM950 378 938 450 968 500 950 560H1200V530L1060 470 975 396Q962 380 950 378Z" fill="#c9545f" opacity=".6"/>
+<path d="M0 590Q160 510 330 560T660 555T960 548T1200 570V800H0Z" fill="#7d1b3a"/>
+<path d="M0 650Q180 570 400 620T800 610T1200 630V800H0Z" fill="#0c5637"/>
+<path d="M0 730Q300 655 600 680T1200 715V800H0Z" fill="#083f29"/>
+<g id="fl"></g></svg>
+<div class="say"><h1 id="hi">Make a wish, Budi</h1><p id="sub" aria-live="polite">31 December. Light the candle, then tap anywhere for more fireworks.</p><p class="np" lang="ne" id="hin">एउटा मैनबत्ती बाल, अनि आकाश हेर।</p></div>
+<svg class="cake" id="cake" viewBox="0 0 240 230" role="img" aria-label="Birthday cake with one candle">
+<ellipse cx="120" cy="214" rx="116" ry="14" fill="#04271a"/><ellipse cx="120" cy="207" rx="112" ry="13" fill="#ffe3e4"/>
+<path d="M26 138h188v62q-94 18-188 0Z" fill="#b50f2e"/><path d="M160 138h54v62q-26 5-54 7Z" fill="#860a24"/>
+<path d="M26 138q94-20 188 0v14q-10 18-22 2-12 22-26 2-12 16-24 0-12 24-26 0-12 16-24 0-12 20-26-1-12 18-24 0-10 8-16-3Z" fill="#fff"/>
+<path d="M60 88h120v50q-60 12-120 0Z" fill="#ffb01f"/><path d="M146 88h34v50q-15 4-34 5Z" fill="#ee8a0e"/>
+<path d="M60 88q60-14 120 0v10q-8 14-18 2-10 18-20 1-11 14-22 0-11 18-22 0-10 14-20-1-8 10-18-2Z" fill="#fff"/>
+<rect x="114" y="46" width="12" height="42" rx="3" fill="#0c5637"/><path d="m114 58 12-7v7l-12 7Zm0 16 12-7v7l-12 7Z" fill="#fff"/><path d="M120 46v-6" stroke="#35081c" stroke-width="2"/>
+<g class="flame"><circle cx="120" cy="26" r="25" fill="#ffd66b" opacity=".35"/><path d="M120 4q15 18 11 29-4 11-11 11t-11-11q-3-10 11-29Z" fill="#ff8a1c"/><path d="M120 18q8 10 6 17-2 7-6 7t-6-7q-1-6 6-17Z" fill="#fff2b8"/></g>
+<use href="#m" transform="translate(44 192)scale(.62)"/><use href="#m" transform="translate(120 197)scale(.75)"/><use href="#m" transform="translate(196 192)scale(.62)"/></svg>
+<div class="duo a" data-who="her"></div><div class="duo b" data-who="him"></div>
+<div class="act"><button id="light">Light the candle</button><button id="snd" aria-pressed="true">Music on</button></div>
+</header>
+
+<style>
+#hello{background:var(--gold)}#hello .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,5vw,64px);align-items:center}
+#hello img{aspect-ratio:3/4;border-radius:18px;border:8px solid #fff;rotate:-2deg}
+#hello p{font-size:19px;margin-top:16px}@media(max-width:640px){#hello .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<style>
+#bar{position:fixed;inset:0 0 auto;z-index:5;background:#35081cf2;color:#fff;display:flex;align-items:center;justify-content:center;gap:14px;padding:7px 14px;font-weight:600;font-size:15px;transform:translateY(-110%);transition:transform .3s}#bar.on{transform:none}#bar svg{display:block;width:188px;height:26px}#bar use{opacity:.22}#bar use.got{opacity:1}html{scroll-padding-top:38px}
+</style>
+<div id="bar" role="status"><svg viewBox="0 0 188 26" aria-hidden="true"></svg><span id="bt"></span></div>
+<main>
+<section class="band" id="hello"><div class="in">
+<img src="himalaya.jpg" alt="The two of us in traditional dress in front of snowy mountains">
+<div><h2>Officially Sushmita. Unofficially, the boss.</h2>
+<p class="np" lang="ne">सबैले नयाँ वर्ष भन्छन्। मलाई थाहा छ, यो त मेरी बुढीको जन्मदिन हो।</p>
+<p>The Himalaya showed up in full snow for this photo and still came second.</p>
+<p>Tonight people everywhere will count down, cheer and light up the sky. They will say it is for New Year. We know better, Budi. It is your birthday party and the world is invited.</p>
+<p>But the rest of your present is locked. Nine levels, all about us. Every wrong answer costs one kiss, payable to Ranjan.</p></div></div></section>
+
+<style>
+#gate{background:var(--red);color:#fff}#qz{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);background:#fff;color:var(--ink);border-radius:22px;overflow:hidden}
+#qz img{aspect-ratio:1;height:100%}#qz>div{padding:clamp(20px,4vw,44px);display:flex;flex-direction:column;gap:12px;justify-content:center}
+#qz h3{font-size:clamp(24px,3.4vw,34px)}#qz button{text-align:left;background:var(--pink)}#qz button.ok{background:var(--green);color:#fff}#qz button.no{text-decoration:line-through;opacity:.65}#qz button.next{background:var(--gold);text-align:center}
+main>[hidden]{display:none}#gl{outline:0}#qz input{font:600 18px Mukta,sans-serif;min-height:50px;width:100%;border:2px solid var(--ink);border-radius:14px;padding:8px 16px;background:#fff;color:var(--ink)}#qz form{display:flex;flex-direction:column;gap:10px;margin:0}#qz .run{transition:transform .18s;align-self:flex-start}
+#say{min-height:3.2em;font-weight:600}@media(max-width:640px){#qz{grid-template-columns:minmax(0,1fr)}#qz img{aspect-ratio:4/3}}
+</style>
+<section class="band" id="gate"><div class="in"><h2 id="gl" tabindex="-1"></h2><p class="np" lang="ne">सही जवाफ दिए ढोका खुल्छ।</p><p class="lead" id="gp"></p><div id="qz"></div></div></section>
+
+<style>
+#aw{background:var(--pink)}#awl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 22px}#awl figure{margin:0;position:relative}
+#awl img,#row img{border:9px solid #fff;border-bottom-width:30px;border-radius:4px;box-shadow:0 8px 20px #35081c40}#awl img{aspect-ratio:3/4}#awl figure:nth-child(odd){rotate:-1.6deg}#awl figure:nth-child(even){rotate:1.4deg}#awl figcaption{padding-top:14px}#awl svg{position:absolute;right:10px;top:10px;width:64px}
+@media(max-width:760px){#awl{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}#awl h3{font-size:19px}#awl p{font-size:16px;line-height:1.4}#awl svg{width:48px}}
+</style>
+<section class="band" id="aw"><div class="in"><h2>The annual Budi Awards</h2><p class="np" lang="ne">पुरस्कार छ वटा, विजेता एउटै।</p><p class="lead">Six categories, one nominee, zero complaints accepted.</p><div id="awl"></div></div></section>
+
+<style>
+#al{background:var(--green);color:#fff;padding-inline:0}#al .in{padding-inline:max(5vw,18px)}
+#row{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:12px max(5vw,18px,calc((100vw - 1120px)/2)) 16px;scroll-padding-inline:max(5vw,18px)}
+#row figure{flex:none;width:min(76vw,340px);margin:0;scroll-snap-align:start}#row img{aspect-ratio:3/4}#row figure:nth-child(odd){rotate:-1.2deg}#row figure:nth-child(even){rotate:1.2deg}#row figcaption{padding-top:12px;font-size:18px}
+.nav{display:flex;gap:10px;margin-top:14px}
+</style>
+<section class="band" id="al"><div class="in"><h2>Things I would like to look at forever</h2><p class="np" lang="ne">हेरिरहूँ जस्तो लाग्छ।</p><p class="lead">Swipe through. I already have, many times.</p></div>
+<div id="row" tabindex="0" role="region" aria-label="Photo album"></div><div class="in nav"><button id="pv">Previous</button><button id="nx">Next</button></div></section>
+
+<style>
+#qt{background:var(--night);color:#fff}#qt .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(30px,5vw,60px)}#qt h2{grid-column:1/-1}
+#qt blockquote{margin:0}#qt .np{font-size:clamp(27px,4vw,40px);font-weight:800;line-height:1.35;color:var(--gold)}#qt .np::before{content:"“"}#qt .np::after{content:"”"}#qt blockquote p+p{margin-top:8px;font-size:18px}
+@media(max-width:640px){#qt .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="qt"><div class="in"><h2>Said in Nepali, because it hits harder</h2><blockquote><p class="np" lang="ne">घर भनेको ठाउँ होइन, तिमी हौ।</p><p>Home is not a place. It is you.</p></blockquote><blockquote><p class="np" lang="ne">हिमाल अग्लो छ, तर मेरो माया त्योभन्दा अग्लो।</p><p>The Himalaya is tall. My love is taller.</p></blockquote><blockquote><p class="np" lang="ne">तिमी रिसाउँदा पनि राम्री, हाँस्दा त झन् राम्री।</p><p>You are beautiful even when you are angry, and even more when you laugh.</p></blockquote><blockquote><p class="np" lang="ne">चिया चिसो होला, माया कहिल्यै चिसो हुँदैन।</p><p>The tea may go cold. The love never will.</p></blockquote></div></section>
+
+<style>
+#sc{background:var(--gold)}#sc .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(20px,5vw,60px);align-items:center}
+#pad{position:relative;aspect-ratio:1;border-radius:20px;overflow:hidden;border:8px solid #fff;background:var(--green)}#pad img{height:100%}#pad canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;transition:opacity .7s}
+#sc button{background:var(--red);color:#fff}@media(max-width:640px){#sc .in{grid-template-columns:minmax(0,1fr)}#sc .lead{margin-bottom:16px}}
+</style>
+<section class="band" id="sc"><div class="in"><div><h2>Something is under the marigolds</h2><p id="scn" class="np" lang="ne">सयपत्री पन्छाऊ, माया भेटिन्छ।</p><p class="lead" id="sct" aria-live="polite">Brush them away with your finger.</p><button id="clr">Sweep them all off</button></div>
+<div id="pad"><img src="wedding.jpg" alt="Our wedding day, looking at each other in garlands"><canvas id="mg" aria-hidden="true"></canvas></div></div></section>
+
+<style>
+#cp{background:var(--red);color:#fff}#cpl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+#cpl article{background:#fff;color:var(--ink);border-radius:16px;padding:22px 26px;display:flex;flex-direction:column;gap:8px;align-items:flex-start;-webkit-mask:radial-gradient(circle 13px at 0 50%,#0000 98%,#000) 0/51% no-repeat,radial-gradient(circle 13px at 100% 50%,#0000 98%,#000) 100%/51% no-repeat;mask:radial-gradient(circle 13px at 0 50%,#0000 98%,#000) 0/51% no-repeat,radial-gradient(circle 13px at 100% 50%,#0000 98%,#000) 100%/51% no-repeat}
+#cpl button{margin-top:auto}#cpl .on{background:var(--gold)}#cpl .on button{background:var(--green);color:#fff}@media(max-width:640px){#cpl{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="cp"><div class="in"><h2>Coupons, valid on one husband</h2><p class="np" lang="ne">एउटै बुढोमा मात्र लागू।</p><p class="lead">Tap to claim, then show Ranjan the screen. No refunds, no expiry.</p><div id="cpl"></div></div></section>
+
+<style>
+#vd{background:var(--green);color:#fff}#vd a{display:block;position:relative;margin-top:26px;border-radius:20px;overflow:hidden;color:#fff;text-decoration:none}
+#vd img{aspect-ratio:16/9;object-position:50% 22%}#vd span{position:absolute;inset:auto 0 0;padding:70px 20px 20px;font:800 clamp(19px,3vw,26px)/1.2 "Baloo 2",sans-serif;background:linear-gradient(#0000,#35081ce6)}
+#vd a svg{position:absolute;left:50%;top:42%;width:clamp(64px,11vw,104px);transform:translate(-50%,-50%)}
+</style>
+<section class="band" id="vd"><div class="in"><h2>Now showing: us</h2><p class="np" lang="ne">हिरोइन तिमी, हिरो म, कथा हाम्रो।</p>
+<a href="https://youtu.be/7usQwWe_O8s" target="_blank" rel="noopener" id="yt"><img src="wedding.jpg" alt=""><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#ffb01f"/><path d="M40 29v42l34-21Z" fill="#35081c"/></svg><span>Play our video highlights</span></a><p style="margin-top:12px"><a href="https://youtu.be/7usQwWe_O8s" target="_blank" rel="noopener" style="display:inline;margin:0;overflow:visible;text-decoration:underline">Open it on YouTube instead</a></p></div></section>
+
+<style>
+#tn{background:var(--red);color:#fff}#tn .in{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(24px,5vw,64px);align-items:center}
+#cmp{--p:50%;position:relative;aspect-ratio:4/5;border:9px solid #fff;border-radius:10px;overflow:hidden;order:-1}#cmp img{position:absolute;inset:0;height:100%}#cmp .now{object-position:50% 100%;clip-path:inset(0 0 0 var(--p))}#cmp .thn{object-position:50% 0}
+#cmp::after{content:"";position:absolute;inset:0 auto 0 var(--p);width:5px;margin-left:-2px;background:#fff;pointer-events:none}#cmp i{position:absolute;left:var(--p);top:80%;width:54px;height:54px;margin:-27px;border-radius:50%;background:var(--gold);border:4px solid #fff;z-index:1;pointer-events:none;display:grid;place-items:center}
+#cmp b{position:absolute;top:12px;background:#fff;color:var(--ink);border-radius:99px;padding:4px 14px;font:700 17px/1.4 Kalam,Mukta,sans-serif}#cmp b:first-of-type{left:12px}#cmp b:last-of-type{right:12px}
+#cmp input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y;z-index:2}#cmp:focus-within{outline:3px solid var(--gold);outline-offset:3px}
+@media(max-width:640px){#tn .in{grid-template-columns:minmax(0,1fr)}#cmp{order:0}#tn .lead{margin-bottom:0}}
+</style>
+<section class="band" id="tn"><div class="in"><div><h2>Then and now</h2><p class="np" lang="ne">उहिले मेरो हात तिम्रो गालामा, अहिले तिम्रो हात मेरो गालामा।</p><p class="lead">Then, my hand on your cheek. Now, your hand on mine. Drag across the photo to travel between them.</p></div>
+<div id="cmp"><img class="thn" src="then.jpg" alt="An early selfie of us, my hand on your cheek"><img class="now" src="now.jpg" alt="Us in traditional dress by the mountains, your hand on my cheek and my thumbs up"><b>Then, <span lang="ne">उहिले</span></b><b>Now, <span lang="ne">अहिले</span></b><i><svg width="28" height="20" viewBox="0 0 28 20" aria-hidden="true"><path d="M10 2 2 10l8 8M18 2l8 8-8 8" fill="none" stroke="#35081c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></i><input type="range" id="cr" min="0" max="100" value="50" aria-label="Compare then and now"></div></div></section>
+
+<style>
+#tm{background:var(--pink)}#tmc{background:#fff;border-radius:24px;overflow:hidden}#tmc svg{display:block;width:100%}#tmc>div{padding:20px clamp(18px,4vw,40px) 30px;text-align:center}
+#yr{font:800 clamp(44px,9vw,72px)/1 "Baloo 2",sans-serif;color:var(--red)}#tmn{font-size:clamp(22px,3.4vw,30px);margin:6px auto 0;min-height:1.5em}#tme{margin:2px auto 14px;min-height:3.1em}
+#age{-webkit-appearance:none;appearance:none;width:100%;height:48px;background:none;margin:0;cursor:grab;touch-action:pan-y}#age::-webkit-slider-runnable-track{height:14px;border-radius:9px;background:linear-gradient(90deg,#b50f2e,#ffb01f)}#age::-moz-range-track{height:14px;border-radius:9px;background:linear-gradient(90deg,#b50f2e,#ffb01f)}
+#age::-webkit-slider-thumb{-webkit-appearance:none;width:42px;height:42px;margin-top:-14px;border-radius:50%;background:#fff;border:9px solid #35081c}#age::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:#fff;border:9px solid #35081c}
+</style>
+<section class="band" id="tm"><div class="in"><h2>Fast forward to when the name fits</h2><p class="np" lang="ne">तिमी र म, ५० वर्षपछि पनि।</p><p class="lead">Drag the button and watch us get old together.</p>
+<div id="tmc"><svg id="tms" viewBox="0 0 640 330" role="img" aria-label="Cartoon of the two of us, ageing as the slider moves"></svg>
+<div><p id="yr">2026</p><p id="tmn" class="np" lang="ne"></p><p id="tme"></p><input type="range" id="age" min="0" max="50" value="0" aria-label="Years from now"></div></div></div></section>
+
+<style>
+#wish{background:var(--gold)}#wish .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,64px);align-items:center}#wish video{display:block;width:100%;max-width:380px;margin:auto;aspect-ratio:9/16;object-fit:cover;border:9px solid #fff;border-radius:10px;rotate:-1.2deg;background:var(--night)}
+#wish .big{font:800 clamp(30px,5vw,46px)/1.12 "Baloo 2",sans-serif;color:var(--red);margin-top:18px}@media(max-width:640px){#wish .in{grid-template-columns:minmax(0,1fr)}}
+#end{background:var(--pink);text-align:center}#end p{margin-inline:auto}#cd{background:#fff;border:5px double var(--red);border-radius:12px;max-width:560px;margin:26px auto;padding:28px 22px}#cd dl{margin:16px 0 0;display:grid;gap:12px}#cd dt{font-size:15px}#cd dd{margin:0;font:800 22px/1.2 "Baloo 2",Mukta,sans-serif;color:var(--red);overflow-wrap:anywhere}
+</style>
+<section class="band" id="wish"><div class="in"><video id="vid" src="wish.mp4" poster="wish.jpg" controls playsinline preload="metadata" aria-label="Birthday message from Ranjan"></video>
+<div><h2>A message from your Buda</h2><p class="lead">Press play. Sound up.</p><p class="big">I am very proud of you. You are the best.</p><p class="np" lang="ne" style="font-size:24px">मलाई तिमीमा धेरै गर्व छ। तिमी बेस्ट हौ!</p></div></div></section>
+
+<style>
+#lt{background:var(--night);color:#fff}#lt .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,64px);align-items:center}
+#lt .in>div{background:#fff6f2;color:var(--ink);border-radius:6px;padding:clamp(24px,4vw,44px);rotate:.8deg;font-family:Kalam,Mukta,cursive}#lt img{aspect-ratio:2/3;border-radius:18px}#lt p{font-size:19px;margin-top:16px}#lt .sig{font:700 32px Kalam,cursive;color:var(--red)}#lt button{margin-top:24px}
+@media(max-width:640px){#lt .in{grid-template-columns:minmax(0,1fr)}#lt img{aspect-ratio:4/5}}
+</style>
+<section class="band" id="lt"><div class="in"><img src="forehead.jpg" alt="A kiss on the forehead on our wedding day"><div><h2>Dear Budi,</h2>
+<p>I call you Budi, which is a big promise if you think about it. I will be there when the name finally comes true, looking for my glasses.</p>
+<p>The first thing I noticed about you was the way you walk. I have been happily following you ever since.</p>
+<p>Thank you for the laugh that takes over your whole face, for reaching back for my hand, and for making every place we stand in feel like ours.</p>
+<p>I am very proud of you. You are the best, and I do not say it often enough. The year ends today, but my favourite part of it is not going anywhere. Happy birthday, Sushmita.</p>
+<p class="np" lang="ne">तिमीले सोचेको र आँटेको सब्बै कुरा सधैँ पूरा होस्। जन्मदिनको लाखौँ करोडौँ शुभकामना!</p>
+<p class="np" lang="ne">उही, तिम्रो मायामा पागल</p>
+<p class="sig">तिम्रो बुढो, Ranjan</p><button id="fin">One more round of fireworks</button></div></div></section>
+
+<section class="band" id="end"><div class="in"><h2>Game complete. Budi wins.</h2><p class="np" lang="ne">खेल सकियो, माया सकिएको छैन।</p>
+<div id="cd"><h3>Official result card</h3><dl><div><dt>Ranjan shall now be known as</dt><dd id="rn"></dd></div><div><dt>Kisses owed for wrong answers</dt><dd id="rk"></dd></div></dl><dl id="ra"></dl><dl><div><dt>Rank</dt><dd>Best Budi in the world</dd></div></dl></div>
+<p id="cps" aria-live="polite">Copy your answers and send them to Ranjan. He has not seen them yet.</p><div class="act2" style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px"><button id="cpy" style="background:var(--red);color:#fff">Copy my answers</button><button id="again">Play again</button></div></div></section>
+</main>
+<style>
+#pk{position:fixed;right:6px;bottom:0;z-index:6;width:84px;transform:translateY(110%);transition:transform .5s cubic-bezier(.3,1.5,.5,1)}#pk.up{transform:translateY(14px)}
+#pk button{all:unset;display:block;cursor:pointer;width:84px}#pk button:focus-visible{outline:3px solid #fff}#pk svg{display:block}
+#bb{position:absolute;right:62px;bottom:92px;width:max-content;max-width:210px;background:#fff;color:var(--ink);padding:8px 14px;border-radius:18px 18px 2px 18px;box-shadow:0 5px 18px #35081c55;opacity:0;scale:.6;transform-origin:100% 100%;transition:.25s;pointer-events:none}#bb.on{opacity:1;scale:1}#bb span{display:block;font-size:14px;line-height:1.3}
+</style>
+<aside id="pk"><p id="bb" aria-live="polite"><b class="np" lang="ne"></b><span></span></p><button id="pkb" aria-label="Tap cartoon Ranjan"></button></aside>
+
+<script>{
+const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+$('fl').innerHTML=Array.from({length:46},(_,i)=>`<use href="#m" transform="translate(${i*27-8} ${748+(i*37%46)-(i%3)*9})scale(${.8+(i*7%6)/10})"/>`).join('');
+
+// fireworks
+const c=$('fx'),x=c.getContext('2d'),cols=['#ffb01f','#ff5a6e','#fff2b8','#5fe0a0','#ff8a1c','#ffffff'];let ws=[],taps=0,ps=[],until=0,next=0,run=0,last=0;
+const size=()=>{const d=Math.min(devicePixelRatio||1,2);c.width=innerWidth*d;c.height=innerHeight*d;x.setTransform(d,0,0,d,0,0)};size();addEventListener('resize',size);
+const burst=(X=innerWidth*(.12+Math.random()*.76),Y=innerHeight*(.1+Math.random()*.4))=>{const a=cols[Math.random()*6|0],b=cols[Math.random()*6|0],s=110+Math.random()*130;for(let i=0;i<64;i++){const t=i/64*6.283,v=s*(i%2?1:.55)*(.9+Math.random()*.2);ps.push({x:X,y:Y,u:Math.cos(t)*v,v:Math.sin(t)*v,l:1,c:i%2?a:b})}};
+const tick=t=>{const d=Math.min((t-last)/1000,.04);last=t;x.clearRect(0,0,innerWidth,innerHeight);if(t<until&&t>next){burst();next=t+260+Math.random()*380}
+ps=ps.filter(p=>p.l>0);x.lineCap='round';x.lineWidth=3;for(const p of ps){p.u*=1-1.3*d;p.v=p.v*(1-1.3*d)+70*d;p.x+=p.u*d;p.y+=p.v*d;p.l-=d*.6;x.globalAlpha=Math.max(p.l,0);x.strokeStyle=p.c;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(p.x-p.u*.09,p.y-p.v*.09);x.stroke()}x.globalAlpha=1;
+ws=ws.filter(w=>w.l>0);x.textAlign='center';x.font='800 30px "Baloo 2","Noto Sans Devanagari",sans-serif';x.lineJoin='round';x.lineWidth=6;for(const w of ws){w.l-=d*.75;w.y-=45*d;x.globalAlpha=Math.min(1,Math.max(w.l,0)*2);x.strokeStyle='#35081c';x.strokeText(w.t,w.x,w.y);x.fillStyle='#ffd66b';x.fillText(w.t,w.x,w.y)}x.globalAlpha=1;
+if(ps.length||ws.length||t<until)requestAnimationFrame(tick);else run=0};
+const boom=s=>{if(calm)return;const n=performance.now();until=n+s*1000;next=0;if(!run){run=1;last=n;requestAnimationFrame(tick)}};
+
+// every tap: a burst and a Nepali word right where the finger landed
+const words=['माया','मेरी बुढी','शुभकामना','मेरी रानी','हाँस न','मुटु'];
+addEventListener('click',e=>{if(calm||(!e.clientX&&!e.clientY))return;if(ps.length<900)burst(e.clientX,e.clientY);ws.push({x:Math.min(Math.max(e.clientX,75),innerWidth-75),y:Math.max(e.clientY-34,40),l:1.2,t:words[taps++%words.length]});if(!run){run=1;last=performance.now();requestAnimationFrame(tick)}},true);
+
+// music box: the traditional birthday tune
+let ac,on=true,gain;const tune=[[67,.75],[67,.25],[69,1],[67,1],[72,1],[71,2],[67,.75],[67,.25],[69,1],[67,1],[74,1],[72,2],[67,.75],[67,.25],[79,1],[76,1],[72,1],[71,1],[69,2],[77,.75],[77,.25],[76,1],[72,1],[74,1],[72,3]];
+const hush=()=>{if(gain)gain.gain.value=0;gain=null};
+const play=()=>{hush();if(!on)return;try{ac=ac||new(window.AudioContext||webkitAudioContext)();ac.resume();gain=ac.createGain();gain.gain.value=.22;gain.connect(ac.destination);let t=ac.currentTime+.15;for(const[n,b]of tune){for(const[m,g]of[[1,1],[3,.18]]){const o=ac.createOscillator(),e=ac.createGain();o.frequency.value=440*2**((n+12-69)/12)*m;e.gain.setValueAtTime(0,t);e.gain.linearRampToValueAtTime(g,t+.01);e.gain.exponentialRampToValueAtTime(.001,t+1.3);o.connect(e).connect(gain);o.start(t);o.stop(t+1.35)}t+=b*.46}}catch{}};
+$('light').onclick=()=>{$('cake').classList.add('lit');$('hi').textContent='Happy birthday, Budi!';$('sub').textContent='See? The whole world is setting off fireworks for you.';$('hin').textContent='जन्मदिनको धेरै धेरै शुभकामना, मेरी बुढी!';$('light').textContent='Do it again';boom(12);play()};
+$('snd').onclick=()=>{on=!on;$('snd').textContent=on?'Music on':'Music off';$('snd').setAttribute('aria-pressed',on);if(!on)hush()};
+$('fin').onclick=()=>{boom(14);play()};
+
+// the game. L: level number. op: sections unlocked (empty means another question follows in the same level).
+// a: choices [text, right?, reply]. own: she types anything, saved under the label in sv. ty: typed answer that is checked.
+const LV=[
+{L:1,im:'daisy',al:'Our selfie with a white flower',po:'50% 60%',op:['aw'],pr:'the Budi Awards',q:'Where did we first meet?',ne:'हामी पहिलो पटक कहाँ भेटियौँ?',a:[['Near Dhyankuti',1,'Correct! School is right too. The best places have two names.'],['At school',1,'Correct! Near Dhyankuti is right too. Best lesson I ever had.'],['In Ranjan\'s dreams',0,'Also true, but the examiner needs a real place.']]},
+{L:2,im:'hand',al:'You walking ahead, leading me by the hand',po:'50% 62%',op:['al'],pr:'the photo album',q:'What did I first notice about you?',ne:'मैले तिमीमा सबैभन्दा पहिला के याद गरेँ?',a:[['My cooking',0,'That came later. Try again.'],['The way I walk',1,'Correct. You walked past and I was finished.'],['How loudly I laugh',0,'A close second. Try again.']]},
+{L:3,im:'lighthouse',al:'Our selfie at the white lighthouse',po:'50% 100%',op:['qt'],pr:'love notes in Nepali',q:'What do you like to call me the most?',ne:'मलाई के भनेर बोलाउन सबैभन्दा मन पर्छ?',nm:1,a:[['Buda',1,'Noted. Buda and Budi, a matching set.'],['Baby',1,'Noted. Baby is blushing right now.']],own:'Or type your own name for me',re:'Noted. {v} it is, forever.'},
+{L:4,im:'smile',al:'Your smiling selfie',po:'50% 35%',op:[],pr:'the marigold mystery',q:'What food do I make that you love the most?',ne:'मैले बनाएको कुन खाना सबैभन्दा मन पर्छ?',own:'Type the dish',sv:'Best dish by Ranjan',re:'{v}! Ranjan is already looking for his apron.'},
+{L:4,im:'bench',al:'You on a wooden bench',po:'50% 48%',op:['sc'],pr:'the marigold mystery',q:'What do you always say when you are hungry or sleepy?',ne:'भोक वा निद्रा लाग्दा सधैँ के भन्छ्यौ?',own:'Type your famous line',sv:'Famous hungry or sleepy line',re:'"{v}" I can already hear you saying it.'},
+{L:5,im:'arm',al:'Us, arm in arm',po:'50% 60%',op:[],pr:'four love coupons',q:'Who gets angry first, and who says sorry first?',ne:'पहिला को रिसाउँछ, अनि सरी पहिला कसले भन्छ?',a:[['Ranjan gets angry, Budi says sorry',0,'Lovely story. Nobody believes it.'],['Budi gets angry, we take turns saying sorry',1,'Correct, and very honest of you.'],['We never fight',0,'Ha! Good one. Try again.']]},
+{L:5,im:'sky',al:'You with your arms crossed',po:'50% 62%',op:['cp'],pr:'four love coupons',q:'What do I do that annoys you the most?',ne:'मेरो कुन बानीले सबैभन्दा झर्को लाग्छ?',own:'Be honest, he can take it',sv:'Most annoying Ranjan habit',re:'Complaint received. He promises to improve. Slowly.'},
+{L:6,im:'himalaya',al:'Us in front of the mountains',po:'50% 42%',op:['vd'],pr:'our movie',q:'Which trip was our best one?',ne:'हाम्रो सबैभन्दा राम्रो घुमाइ कुन थियो?',own:'Type the trip',sv:'Our best trip',re:'{v}! Let us do that one again.'},
+{L:7,im:'velvet',al:'You in red velvet and gold',po:'50% 22%',op:['tn'],pr:'then and now',q:'Type the secret password: what does Ranjan call you?',ne:'रन्जनले तिमीलाई के भन्छ?',ty:/^(meri|mero|मेरी)?\s*(bu+d+h?i+|(बु|बू)[डढ][िी])\W*$/i,ok:'Password accepted. Hello, Budi.',no:'Hint: it starts with B and it makes you sound 80.'},
+{L:8,im:'jetty',al:'You on the jetty in a red sari',po:'50% 28%',op:['tm'],pr:'the time machine',q:'Where are we going next?',ne:'अब हामी कहाँ घुम्न जाने?',own:'Type anywhere in the world',sv:'Our next trip',re:'{v}? Pack your bags, Budi.'},
+{L:9,im:'navy',al:'You in a navy dress by the water',po:'50% 50%',op:[],pr:'a message from your Buda',q:'How proud is Ranjan of you?',ne:'रन्जनलाई तिमीमा कति गर्व छ?',a:[['A little',0,'Wrong! Very wrong! Try again.'],['Quite a lot',0,'Warmer, but still far too low.'],['Very, because I am the best',1,'Correct. Very proud, and yes, you are the best.']]},
+{L:9,im:'hug',al:'Hugging me from behind on the grass',po:'50% 45%',op:['wish','lt','end'],pr:'a message from your Buda',q:'Will you still love me when we are really Buda and Budi?',ne:'साँच्चिकै बुढाबुढी हुँदा पनि माया गर्छ्यौ?',run:1,a:[['Yes, forever',1,'Best answer of the whole game.'],['हुन्छ नि!',1,'Best answer of the whole game.'],['No',0,'That button is broken. Please choose another.']]}],LN=9;
+const mk=(t,p,cl)=>{const e=document.createElement(t);if(cl)e.className=cl;if(p)e.textContent=p;return e};
+let G={lv:0,k:0,n:'Buda',an:{}};try{G={...G,...JSON.parse(localStorage.budiGame2||'{}')}}catch{}
+if(location.hash=='#all')G.lv=LV.length;
+const keep=()=>{try{localStorage.budiGame2=JSON.stringify(G)}catch{}};
+document.querySelector('#bar svg').innerHTML=Array.from({length:LN},(_,i)=>`<use href="#m" transform="translate(${11+i*21} 13)scale(.46)"/>`).join('');
+const kisses=()=>G.k+(G.k==1?' kiss':' kisses');
+const board=()=>{document.querySelectorAll('#bar use').forEach((u,i)=>u.classList.toggle('got',i<(LV[G.lv]?LV[G.lv].L-1:LN)));$('bt').textContent=G.k?`You owe ${kisses()}`:LV[G.lv]?`Level ${LV[G.lv].L} of ${LN}`:'All levels complete';$('rn').textContent=G.n;$('rk').textContent=G.k?kisses():'None, so one bonus kiss is due';$('ra').replaceChildren(...LV.filter(l=>l.sv&&G.an[l.sv]).map(l=>{const d=mk('div');d.append(mk('dt',l.sv),mk('dd',G.an[l.sv]));return d}))};
+const ask=()=>{LV.forEach((l,i)=>l.op.forEach(o=>$(o).hidden=i>=G.lv));board();const g=$('gate'),l=LV[G.lv];g.hidden=!l;if(!l)return;
+const two=LV.filter(o=>o.L==l.L);$(LV.slice(0,G.lv).flatMap(o=>o.op).pop()||'hello').after(g);$('gl').textContent=`Level ${l.L}`;$('gp').textContent=two.length>1?`Question ${two.indexOf(l)+1} of 2 to unlock ${l.pr}.`:`Answer to unlock ${l.pr}.`;
+const im=mk('img'),d=mk('div'),say=mk('p');im.src=`${l.im}.jpg`;im.alt=l.al;im.style.objectPosition=l.po;say.id='say';say.setAttribute('aria-live','polite');const np=mk('p',l.ne,'np');np.lang='ne';d.append(mk('h3',l.q),np);$('qz').replaceChildren(im,d);
+const win=t=>{say.textContent=t;d.querySelectorAll('button,input').forEach(e=>e.disabled=true);boom(1.2);const n=mk('button',l.op.length?`Unlock ${l.pr}`:'Next question','next');n.onclick=()=>{G.lv++;keep();ask();if(l.op.length){boom(2.5);petals()}$(l.op[0]||'gate').scrollIntoView({behavior:calm?'auto':'smooth'})};d.append(n)};
+const lose=t=>{G.k++;keep();board();say.textContent=t+' That is one kiss for Ranjan.'};
+for(const[t,ok,re]of l.a||[]){const b=mk('button',t);if(l.run&&!ok){b.className='run';let c=0;const flee=()=>{if(c++>5){b.remove();say.textContent='The No button has resigned.';return}b.style.transform=`translate(${Math.random()*Math.max(0,d.clientWidth-150)}px,${Math.random()*90-60}px) rotate(${Math.random()*30-15}deg)`;say.textContent=re};b.onpointerenter=e=>{if(e.pointerType=='mouse')flee()};b.onclick=flee}
+else b.onclick=()=>{if(ok){b.className='ok';if(l.nm){G.n=t;keep();board()}win(re)}else{b.className='no';b.disabled=true;lose(re)}};d.append(b)}
+if(l.own||l.ty){const f=mk('form'),i=mk('input'),b=mk('button',l.nm?'Use this name':l.own?'That is my answer':'Check password');i.id='typed';i.maxLength=l.nm?30:90;i.autocomplete='off';i.setAttribute('aria-label',l.own||l.q);i.placeholder=l.own||'Type it here';f.append(i,b);f.onsubmit=e=>{e.preventDefault();const v=i.value.trim();if(!v){say.textContent='Type something first.';return}if(l.ty&&!l.ty.test(v)){lose(l.no);return}if(l.nm){G.n=v;keep();board()}if(l.sv){G.an[l.sv]=v;keep();board()}win(l.ok||l.re.replace('{v}',()=>v))};d.append(f)}
+d.append(say)};
+$('again').onclick=()=>{G={lv:0,k:0,n:'Buda',an:{}};keep();ask();scrollTo(0,0)};
+$('cpy').onclick=async()=>{const t=['Budi game results',...[...document.querySelectorAll('#cd dl>div')].map(d=>d.children[0].textContent+': '+d.children[1].textContent)].join('\n');try{await navigator.clipboard.writeText(t);$('cps').textContent='Copied. Now paste it in a message to Ranjan.'}catch{$('cps').textContent='Copying did not work here. Take a screenshot of the card instead.'}};
+$('yt').onclick=e=>{e.preventDefault();hush();const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/7usQwWe_O8s?autoplay=1&playsinline=1';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';f.title='Our video highlights';f.style.cssText='display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:20px;margin-top:26px';$('yt').replaceWith(f)};
+$('vid').onplay=()=>hush();
+
+const ribbon='<svg viewBox="0 0 64 84" aria-hidden="true"><path d="m18 44-8 38 14-8 8 8 8-8 14 8-8-38Z" fill="#b50f2e"/><g transform="translate(32 28)scale(1.3)"><use href="#m"/></g></svg>';
+$('awl').innerHTML=[['laugh','Laughing by the lake with sunflowers','50% 20%','Best laugh','Heard across the lake. The trees are still talking about it.','हाँसो नम्बर वान'],['kick','Heel kicked up, holding sunflowers','50% 40%','Best heel flick','Full marks for balance, sunflowers and drama.','हाँसोसँगै स्टाइल पनि'],['mirror','Smiling into the round mirror','50% 60%','Most likely to check the mirror','To be fair, the mirror was the lucky one.','ऐना पनि लजायो'],['hand','Leading me by the hand in a red sari','50% 60%','Tour guide of the year','I have no idea where we are going. I am coming anyway.','जता लैजान्छ्यौ, म उतै'],['jetty','On the jetty in a red sari and sunglasses','50% 40%','Best use of red','The lake turned up in blue just to match.','रातोमा मेरी रानी'],['sky','Arms crossed, gazing up near the mountains','50% 60%','Chief sky inspector','Arms folded. Clouds reviewed. Weather approved.','बादलको पनि हाकिम']].map(([f,a,p,h,t,ne])=>`<figure><img loading="lazy" src="${f}.jpg" alt="${a}" style="object-position:${p}">${ribbon}<figcaption><h3>${h}</h3><p class="np" lang="ne">${ne}</p><p>${t}</p></figcaption></figure>`).join('');
+$('row').innerHTML=[['daisy','Selfie with a white flower between us','One flower, two faces, and I got the better seat.'],['lake','White outfit by the lake','The clouds rehearsed all day for this.'],['hug','Hugging me from behind on the grass','My favourite backpack.'],['navy','In a navy dress, looking across the water','Main character, opening scene.'],['bench','Sitting on a wooden bench under a round mirror','That fluffy vest has its own fan club.']].map(([f,a,t])=>`<figure><img src="${f}.jpg" alt="${a}"><figcaption>${t}</figcaption></figure>`).join('');
+const go=d=>$('row').scrollBy({left:d*($('row').firstElementChild.offsetWidth+16),behavior:calm?'auto':'smooth'});$('pv').onclick=()=>go(-1);$('nx').onclick=()=>go(1);
+$('row').onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();go(d)}};
+
+// marigold scratch
+const g=$('mg'),y=g.getContext('2d');g.width=g.height=800;y.fillStyle='#0c5637';y.fillRect(0,0,800,800);
+const fl=(X,Y,r)=>{for(const[n,k,col]of[[11,.72,'#d95f06'],[9,.5,'#f58a12'],[6,.26,'#ffb01f']]){y.fillStyle=col;for(let i=0;i<n;i++){const t=i/n*6.283+k*5;y.beginPath();y.arc(X+Math.cos(t)*r*k,Y+Math.sin(t)*r*k,r*.3,0,7);y.fill()}}};
+for(let i=0;i<110;i++)fl((i%10)*88+(i/10&1)*44-20+Math.random()*16,(i/10|0)*78+Math.random()*16,58);
+y.globalCompositeOperation='destination-out';y.lineWidth=120;y.lineCap='round';let pt,moved=0,done=0;
+const reveal=()=>{if(done)return;done=1;g.style.opacity=0;g.style.pointerEvents='none';$('sct').textContent='The best thing I ever said yes to.';$('scn').textContent='भेटियो! मेरो सबैभन्दा राम्रो निर्णय।';$('clr').hidden=true;boom(4)};
+const at=e=>{const r=g.getBoundingClientRect();return[(e.clientX-r.left)/r.width*800,(e.clientY-r.top)/r.height*800]};
+g.onpointerdown=e=>{g.setPointerCapture(e.pointerId);pt=at(e)};g.onpointermove=e=>{if(!pt||done)return;const n=at(e);y.beginPath();y.moveTo(...pt);y.lineTo(...n);y.stroke();moved+=Math.hypot(n[0]-pt[0],n[1]-pt[1]);pt=n;if(moved>4200)reveal()};g.onpointerup=g.onpointercancel=()=>pt=null;$('clr').onclick=reveal;
+
+// coupons
+let got=[];try{got=JSON.parse(localStorage.budi||'[]')}catch{}
+$('cpl').innerHTML=[['Breakfast in bed','Made by Ranjan. Edible, probably.','ओछ्यानमै चिया र नास्ता'],['Win one argument','Effective immediately. No evidence required.','एउटा झगडा सित्तैमा जित'],['Dinner, your choice','And nobody is allowed to say "anything is fine".','आज के खाने? तिमी नै भन।'],['Unlimited photos','I will kneel, crouch or lie down for the angle. No sighing.','फोटो खिच्दा झर्को मान्दिनँ।']].map(([h,t,ne],i)=>`<article><h3>${h}</h3><p class="np" lang="ne">${ne}</p><p>${t}</p><button data-i="${i}"></button></article>`).join('');
+$('cpl').querySelectorAll('button').forEach(b=>{const i=+b.dataset.i,p=()=>{const o=got.includes(i);b.textContent=o?'Claimed, Ranjan owes you':'Claim this';b.setAttribute('aria-pressed',o);b.parentNode.className=o?'on':''};p();b.onclick=()=>{got=got.includes(i)?got.filter(v=>v!==i):[...got,i];try{localStorage.budi=JSON.stringify(got)}catch{}p()}});
+// the cartoon couple
+const skin='#dca073',eyes=(a,b,y)=>`<g fill="#24121a"><ellipse class="eye" cx="${a}" cy="${y}" rx="4.5" ry="6"/><ellipse class="eye" cx="${b}" cy="${y}" rx="4.5" ry="6"/></g><circle cx="${a+1.5}" cy="${y-2}" r="1.5" fill="#fff"/><circle cx="${b+1.5}" cy="${y-2}" r="1.5" fill="#fff"/>`,
+crow=y=>`<g class="old" fill="none" stroke="#a9693f" stroke-width="2.2" stroke-linecap="round"><path d="M56 ${y}l7 3M57 ${y+8}l6-1M144 ${y}l-7 3M143 ${y+8}l-6-1"/></g>`;
+const him=`<path d="M18 240Q20 174 70 160h60q50 14 52 80Z" fill="#47516b"/><path d="M130 160q50 14 52 80h-40Z" fill="#363f57"/><path d="M76 158 100 204 124 158Z" fill="#fff"/><path d="m76 158-14 10 34 52 4-16ZM124 158l14 10-34 52-4-16Z" fill="#5c678a"/><path d="M84 136h32v26l-16 16-16-16Z" fill="#c1814f"/>
+<circle cx="50" cy="98" r="10" fill="#c98a5e"/><circle cx="150" cy="98" r="10" fill="#c98a5e"/><path d="M52 76q0-36 48-36t48 36v30q0 48-48 48t-48-48Z" fill="${skin}"/><path d="M50 60h10v30l-9 8ZM150 60h-10v30l9 8Z" style="fill:var(--h1,#24161a)"/>
+<path d="M51 92q5 20 23 22 12-9 26-8 14-1 26 8 18-2 23-22v14q0 52-49 52t-49-52Z" style="fill:var(--h1,#24161a)"/><path d="M83 122q17 7 34 0-3 18-17 18t-17-18Z" fill="#fff"/><path d="M98 90q-6 14 4 14" fill="none" stroke="#b87748" stroke-width="3" stroke-linecap="round"/>
+${eyes(78,122,88)}<g fill="none" stroke="#24121a" stroke-width="3.5"><rect x="60" y="75" width="35" height="27" rx="9" fill="#fff" fill-opacity=".2"/><rect x="105" y="75" width="35" height="27" rx="9" fill="#fff" fill-opacity=".2"/><path d="M95 84q5-4 10 0"/></g><path d="M66 70q10-6 22-1M112 69q12-5 22 1" fill="none" style="stroke:var(--h1,#24161a)" stroke-width="4.5" stroke-linecap="round"/>${crow(106)}
+<path d="M48 66 58 20q46-16 88 6l6 40q-50-13-104 0Z" fill="#241a24"/><path d="M58 20q46-16 88 6l-52 8Z" fill="#40303c"/><path d="M104 40q12 4 10 14m-10-14-4 14m-4-8 16 4" stroke="#ffb01f" stroke-width="3" fill="none" stroke-linecap="round"/>`;
+const her=`<path d="M40 100q-4-76 60-76t60 76q14 60-4 104H44q-18-44-4-104Z" style="fill:var(--h2,#3f1c17)"/><path d="M20 240q4-60 54-74h52q50 14 54 74Z" fill="#c8102e"/><path d="M126 166q50 14 54 74h-34Z" fill="#980b22"/><path d="M84 136h32v28q-16 18-32 0Z" fill="#c98a5e"/><path d="M68 170q26 24 62 70" fill="none" stroke="#1d9a57" stroke-width="13"/><path d="M76 166q24 30 48 0" fill="none" stroke="#ffb01f" stroke-width="6"/>
+<path d="M56 84q0-42 44-42t44 42v18q-2 46-44 48-42-2-44-48Z" fill="#e3aa7f"/><path d="M52 98q-2-60 48-62 50 2 48 62-10-34-48-46-38 12-48 46Z" style="fill:var(--h2,#3f1c17)"/>
+<path d="M53 78q14-28 47-30 33 2 47 30" fill="none" stroke="#ffb01f" stroke-width="7"/><path d="M89 48a11 11 0 1 0 22 0q-11 8-22 0Z" fill="#ffd66b"/><path d="M96 60h8l-4 9Z" fill="#ffb01f"/><circle cx="100" cy="76" r="3.6" fill="#c8102e"/>
+${eyes(80,120,94)}<path d="M72 90q7-8 15-1M113 89q8-7 15 1" fill="none" stroke="#24121a" stroke-width="3" stroke-linecap="round"/><path d="M70 81q10-7 19-2M111 79q9-5 19 2" fill="none" style="stroke:var(--h2,#3f1c17)" stroke-width="3.5" stroke-linecap="round"/><path d="M99 98q-6 11 3 11" fill="none" stroke="#bd8054" stroke-width="3" stroke-linecap="round"/><circle cx="94" cy="107" r="2" fill="#ffd66b"/><g fill="#ff5a6e" opacity=".4"><circle cx="69" cy="112" r="9"/><circle cx="131" cy="112" r="9"/></g><path d="M83 120q17 5 34 0-3 18-17 18t-17-18Z" fill="#fff" stroke="#b50f2e" stroke-width="4" stroke-linejoin="round"/><circle cx="53" cy="116" r="5" fill="#ffb01f"/><circle cx="147" cy="116" r="5" fill="#ffb01f"/>
+<g class="old" fill="none" stroke="#b50f2e" stroke-width="3"><circle cx="80" cy="95" r="15"/><circle cx="120" cy="95" r="15"/><path d="M95 93q5-4 10 0"/></g>${crow(110)}`;
+document.querySelectorAll('.duo').forEach(e=>e.innerHTML=`<svg viewBox="0 0 200 240" aria-hidden="true">${e.dataset.who=='him'?him:her}</svg>`);
+
+// marigold garlands
+{const fl=(X,Y,k)=>`<g transform="translate(${X} ${Y})scale(${k})">${[0,60,120,180,240,300].map(a=>`<circle cx="${(11*Math.cos(a/57.3)).toFixed(1)}" cy="${(11*Math.sin(a/57.3)).toFixed(1)}" r="8" fill="#f07c0c"/>`).join('')}<circle r="10" fill="#ffb01f"/><circle r="4" fill="#ffd66b"/></g>`;
+let t='';for(let i=0;i<=10;i++){const u=i/10;t+=fl(u*150,8+120*u*(1-u),.5)}
+const v=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 62"><path d="M0 8v40M150 8v40" stroke="#1d9a57" stroke-width="3"/><path d="M0 26q-13 12 0 32 13-20 0-32ZM150 26q-13 12 0 32 13-20 0-32Z" fill="#1d9a57"/>${t}</svg>`;
+document.documentElement.style.setProperty('--toran',`url("data:image/svg+xml,${encodeURIComponent(v)}")`);
+for(const i of['gate','al','qt','cp','vd','lt'])$(i).prepend(mk('div','','toran'))}
+
+// opening the gift
+const petals=()=>{if(calm)return;for(let i=0;i<34;i++){const p=mk('i','','pt');p.style.cssText=`left:${Math.random()*100}vw;background:${['#ffb01f','#f07c0c','#ff5a6e'][i%3]};--x:${Math.random()*120-60}px;--d:${4+Math.random()*4}s;--w:${Math.random()*2.5}s`;document.body.append(p);setTimeout(()=>p.remove(),11000)}};
+document.documentElement.style.overflow='hidden';document.querySelector('main').inert=$('top').inert=true;
+$('open').onclick=()=>{if($('gift').classList.contains('open'))return;$('gift').classList.add('open');document.documentElement.style.overflow='';document.querySelector('main').inert=$('top').inert=false;scrollTo(0,0);boom(1.5);petals()};
+$('light').addEventListener('click',()=>{petals();document.querySelectorAll('.duo').forEach(e=>{e.classList.remove('party');void e.offsetWidth;e.classList.add('party')})});
+
+// fast forward
+$('tms').innerHTML=`<rect id="skyr" width="640" height="330" fill="#ffc9a3"/><circle id="sun" cx="320" cy="120" r="62" fill="#fff2b8"/><path d="M0 230 110 150 170 190 270 80Q290 62 312 84L420 200 500 140 640 240V330H0Z" fill="#fff" opacity=".75"/><path d="M0 262Q160 200 330 248T640 236V330H0Z" fill="#0c5637"/><g transform="translate(112 74)scale(1.12)rotate(4 100 240)">${her}</g><g transform="translate(304 66)scale(1.14)rotate(-4 100 240)">${him}</g>`+Array.from({length:17},(_,i)=>`<use href="#m" transform="translate(${i*41-8} ${320+i%3*5})"/>`).join('');
+const mix=(a,b,t)=>'rgb('+[0,1,2].map(i=>Math.round(a[i]+(b[i]-a[i])*t))+')';let grand=0;
+const TM=[[0,'तिमी बुढी होइनौ, तर मेरी बुढी हौ।','You are not old. You are just my Budi.'],[6,'झगडा उही, चिया पनि उही।','Same silly arguments, same cup of tea afterwards.'],[20,'दुवै जना चस्मा खोज्दै, चस्मा टाउकोमै!','Both of us searching for the glasses. They are on your head.'],[38,'कपाल फुल्यो, माया झन् फक्रियो।','The hair went white. The love just kept blooming.'],[50,'अब त साँच्चिकै बुढी! अझै पनि सबैभन्दा राम्री।','Now you are officially a Budi. Still the most beautiful one.']];
+const old=()=>{const n=+$('age').value,t=Math.min(n/44,1),z=$('tms').style;z.setProperty('--h1',mix([36,22,26],[238,234,230],t));z.setProperty('--h2',mix([63,28,23],[226,220,218],t));z.setProperty('--age',Math.max(0,Math.min(1,(n-14)/14)));$('sun').setAttribute('cy',90+n*1.7);$('skyr').setAttribute('fill',mix([255,214,170],[240,110,96],n/50));$('yr').textContent=2026+n;const m=TM.filter(e=>e[0]<=n).pop();$('tmn').textContent=m[1];$('tme').textContent=m[2];if(n==50&&!grand){grand=1;boom(5);petals()}};$('age').oninput=old;old();
+
+// cartoon Ranjan peeks in with a comment for each section
+$('pkb').innerHTML=`<svg viewBox="36 4 128 152" aria-hidden="true">${him}</svg>`;
+$('cr').oninput=e=>$('cmp').style.setProperty('--p',e.target.value+'%');
+const B={tn:['समय कति छिटो गयो!','How fast the time flew!'],hello:['म पनि यहीँ छु है!','I am here too!'],wish:['भिडियोमा म नै हुँ!','That is me in the video!'],end:['अब म्वाइँ देऊ!','Now pay up, kisses please!'],aw:['सबै पुरस्कार तिम्रै!','You win everything!'],al:['कति राम्री मेरी बुढी!','Look how beautiful she is!'],qt:['अलि लाज लाग्यो...','Okay, now I am shy...'],sc:['बिस्तारै है!','Gently, please!'],cp:['लौ, म त फसेँ!','Oh no, I am trapped!'],vd:['पपकर्न खोइ?','Where is the popcorn?'],tm:['म अझै ह्यान्डसम छु नि!','I am still handsome, right?'],lt:['रुने होइन है!','No crying, okay?']},
+C=[['हजुर, भन न!',()=>`Your ${G.n} is listening!`],['एउटा म्वाइँ देऊ न!','One kiss, please!'],['आज तिमी जे भन्छ्यौ त्यही!','Today, whatever you say goes!'],['काउकुती लाग्यो!','That tickles!'],['केक मलाई पनि राख है!','Save me some cake!']];let bt,ci=0;
+const talk=([n,e])=>{const b=$('bb');b.children[0].textContent=n;b.children[1].textContent=typeof e=='function'?e():e;b.classList.add('on');clearTimeout(bt);bt=setTimeout(()=>b.classList.remove('on'),3800)};
+$('pkb').onclick=()=>talk(C[ci++%C.length]);
+const said={},io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){const i=e.target.id;$('pk').classList.toggle('up',i!='top'&&i!='gate');$('bar').classList.toggle('on',i!='top');if(i=='top'||i=='gate')$('bb').classList.remove('on');else if(!said[i]){said[i]=1;talk(B[i])}}},{rootMargin:'-50% 0px -49% 0px'});
+ask();document.querySelectorAll('#top,main>section').forEach(e=>io.observe(e));
+}</script></body></html>
